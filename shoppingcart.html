@@ -17,7 +17,7 @@
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.2.1/css/all.min.css"
     />
-    <style>
+<style>
       :root {
         --redcolor: #bf0f0f;
         --blacknav: #383838;
@@ -42,6 +42,7 @@
         background-image: url(img/.png);
         /* min-height: 5000px; */
         min-height: 5000px;
+        background-image: none !important;
       }
 
       /* Navbar */
@@ -293,7 +294,109 @@
           justify-content: center;
         }
       }
-    </style>
+.cart-section {
+  width: 100%;
+  padding: 2rem 3rem;
+  margin-top: 7rem !important;
+}
+
+/* Tombol Ke Beranda */
+.btn-kembali {
+  background: var(--redcolor);
+  padding: 0.7rem 1.6rem;
+  color: #fff;
+  border-radius: 1rem;
+  font-weight: 500;
+  display: inline-block;
+}
+/* Judul Halaman */
+.cart-title {
+  font-size: 2rem;
+  margin: 3rem 0 2rem 0;
+  font-weight: 700;
+  margin-top: 5rem; 
+}
+
+/* Header Tabel */
+.cart-header {
+  width: 90%;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 0.5fr 0.5fr 0.5fr;
+  font-weight: 600;
+  border-bottom: 2px solid #000;
+  padding-bottom: 0.8rem;
+}
+
+/* State Keranjang Kosong */
+.cart-empty {
+  margin-top: 5rem;
+}
+
+.cart-empty h2 {
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+.cart-empty p {
+  margin-top: 0.3rem;
+  color: #555;
+}
+
+/* Tombol Lihat Menu */
+.btn-lihat-menu {
+  display: inline-block;
+  margin-top: 2rem;
+  background: var(--yellow);
+  padding: 0.8rem 2rem;
+  border-radius: 1rem;
+  color: #fff;
+  font-weight: 600;
+  box-shadow: 0 5px 0 #d48a20;
+}
+
+/* Tombol bawah */
+.cart-bottom-btn {
+  width: 90%;
+  margin: 8rem auto 3rem auto;
+  display: flex;
+  justify-content: space-between;
+}
+
+.btn-cancel,
+.btn-next {
+  background: #bfbfbf;
+  padding: 0.7rem 1.5rem;
+  border-radius: 1rem;
+  color: white;
+  font-weight: 600;
+}
+
+/* Baris atas cart (tombol + logo kecil) */
+.cart-top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem 3rem;
+  margin-top: 1rem; 
+}
+
+/* Baris posisi tombol kiri dan logo kanan */
+.cart-top-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 3rem;
+  margin-top: 1rem 
+}
+
+.cart-small-logo {
+  width: 55px;   
+  height: auto;
+}
+
+
+</style>
 
     <!-- Feather Icon -->
     <script src="https://unpkg.com/feather-icons"></script>
@@ -317,6 +420,46 @@
       </div>
     </nav>
     <!-- Navbar End -->
+
+<!-- Cart Section -->
+<section class="cart-section" style="text-align: center;">
+
+  
+  <!-- Tombol Ke Beranda -->
+  <!-- Baris Tombol & Logo -->
+<!-- Baris tombol kiri + logo kanan -->
+<div class="cart-top-row">
+  <a href="index.html" class="btn-kembali">Ke Beranda</a>
+  <img src="img/LogoTaki.png" class="cart-small-logo" alt="Logo kecil" />
+</div>
+
+
+  <!-- Judul -->
+  <h1 class="cart-title">Keranjang Belanja Anda</h1>
+
+  <!-- Header Tabel -->
+  <div class="cart-header">
+    <span>Produk</span>
+    <span>Harga</span>
+    <span>Jumlah</span>
+    <span>Total</span>
+  </div>
+
+  <!-- State Kosong -->
+  <div class="cart-empty">
+    <h2>Keranjang Anda Masih Kosong</h2>
+    <p>Berbagai menu kami siap untuk anda pesan</p>
+    <a href="menu.html" class="btn-lihat-menu">Lihat Menu</a>
+  </div>
+
+  <!-- Tombol Bawah Kiri / Kanan -->
+  <div class="cart-bottom-btn">
+    <a class="btn-cancel">Batalkan Semua Pesanan</a>
+    <a class="btn-next">Lanjut Ke Pengisian Informasi</a>
+  </div>
+
+</section>
+<!-- Cart Section End -->
 
     <!-- Bottom Navigation -->
     <div class="bottomnav">
